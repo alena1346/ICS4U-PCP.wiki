@@ -1,36 +1,32 @@
-# Initial Project Statement
-<delete this line> This page will serve as your initial project statement. Remove this line once you start ...
+# Initial Project Statement ** IN PROGRESS **
 
 ## Objective
-State the goal of this project.  What will you be creating?
+I will be creating an Android app that goes through a database of songs from the rhythm game Love Live School Idol Festival (LLSIF). If the user wants to gain Loveca (currency used in the game) from the game, they have to take into consideration what kind of cards they are playing with and how skilled they are depending on the song's difficulty. My app will take into consideration the attribute of the song, the difficulty, and the number of Bond Points one will get if they obtain a Full Combo. My app is essentially a game companion app that helps users optimize their Live Points to obtain more Loveca in less time. 
 
 ## Motivations
-What are your motivations for your objective?  Why do you wish to create what you have stated.
+I am a big fan of the game itself, and it takes a lot of effort to calculate what song I should play every time if I want to gain Loveca. The game itself is a test to see whether or not you can manage all of the cards with different skills and attributes, so that you can obtain the best possible score. I wish to create an app like this so that it can help me choose songs more efficiently.
 
 ## Languages
 What programming languages do you for see learning and/or applying?  Although you are in the initial stages, be as specific as possible:
+ * Android Development
  * what facets of the language are you using i.e coding packages(i.e pygames, kivi, pysfml), APIs (i.e twitter, instagram, google maps)
 
 ## Technology
-Indicate what technology you plan to explore/use:
+ * mobile devices, possibly a website
  * hardware (mobile devices, input controllers)
  * IDE
  * Aspects of Version Control(git/github)
 
 ## Benefits
-How will you benefit from this project?
+I'll be able to play songs in the game with less effort. I can simply choose an attribute for a song and find the best song I can play for the specified difficulty. 
 
 ## Forseeable Challenges
-Indicate any challanges you forsee going into the project
+I have never worked with Android Development before. It might also be difficult for me to find a way to get the source code from the game. I will have to do a lot of research to find all of the songs available for the EN server. 
 
 ## High-Level Learning & Action Outline
-As best you can, provide a general outline of how you will dedicate your time from now until mid-june.  You can outline in units of weeks for now.  For example, if you were to work towards creating an iOS application, an outline could look like this:
  * Brainstorm application functionality - 1 Week
- * Learn Swift - 4 Weeks
+ * Learn Android Development - 4 Weeks
  * Application Mock-Ups - 1 Week
  * Development - 6 Weeks
  * Testing & Fixing - 1 Week
  * Documentation - 1 Week
-
-
-
