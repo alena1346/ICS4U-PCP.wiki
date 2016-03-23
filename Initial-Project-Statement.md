@@ -1,3 +1,4 @@
+# [Gantt Chart](https://drive.google.com/a/ycdsbk12.ca/file/d/0B7PXwUQlEYLhQUFENFFMQlV4Tk0/view?usp=sharing)
 # Initial Project Statement 
 # ** IN PROGRESS **
 
